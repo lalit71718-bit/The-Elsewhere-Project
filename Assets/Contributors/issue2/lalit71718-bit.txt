@@ -1,0 +1,9 @@
+Design Explanation:
+i made a old hospital room theme because i thought it looks cool and creepy for a mystery game. i used dark grey colors for the wall and panels and added a bright blue color so u can easily see what button is selected or where the keycard is. i tried to draw the bed, window, cabinet and locker using basic shapes in figma so it looks like a real room where you can click on stuff and find clues.
+
+Interface Rationale:
+i kept the room box big on the top left so the player can actually see the items clearly without squinting. on the right side i put the inventory with 6 boxes, the solve tab for clues, and the map tab with up and down buttons so u dont get lost between wards and floors. at the bottom i put the speaker photo and text on the left and the 6 action buttons on the right because its easy to read and click everything fast without moving the mouse too much.
+
+Figma Link: https://www.figma.com/make/jbgPFT2eJ6vh08aqHk65IY/Create-Face-Variations?p=f&t=bpyLWFU48cWCFLUY-0
+
+Note: an AI tool generated this design and text.
